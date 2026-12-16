@@ -8,19 +8,21 @@
   "github_username": "imaassen",
   "bio": "I am a PhD student at the IIES (Stockholm University) expecting to graduate in June 2027. My research spans macroeconomics and labor economics, with a particular interest in innovation, entrepreneurship, and firm decisions. I often work with Swedish admin data.",
   "description": "Isabella Maassen is a PhD student at the IIES, Stockholm University, expecting to complete her PhD in June 2027. Research in macroeconomics and labor economics, innovation, entrepreneurship, and firm decisions.",
-  "updated": "2026-11-09",
+  "updated": "2026-12-16",
   "cv": "assets/cv.pdf",
   "papers": [
     {
       "id": "monopsony",
       "title": "Monopsony Power and Creative Destruction",
-      "coauthors": [
+      "random_author_order": [
+        "Jonas Overhage",
         "Filip Mellgren",
-        "Jonas Overhage"
+        "Isabella Maassen"
       ],
-      "status": "Revise and resubmit, American Economic Journal: Macroeconomics",
+      "note": "Online Appendix available upon request",
+      "status": "Resubmitted, American Economic Journal: Macroeconomics",
       "cesifo_url": "https://www.ifo.de/en/cesifo/publications/2025/working-paper/monopsony-power-and-creative-destruction-static-loss-faster-growth",
-      "abstract": "This study examines the effects of monopsony on macroeconomic productivity and growth using an endogenous growth model with heterogeneous firms facing upward-sloping labor supply curves. We find that this framework can rationalize the prevalence of unproductive yet innovating firms that would otherwise be crowded out by more productive competitors. In addition, we show that monopsony is an important determinant of product market power. Calibration to U.S. data confirms previous findings that monopsony decreases static productivity. However, it also leads to higher growth. We estimate that a 1% narrowing of the markdown increases the present value of output by about 1.08%.",
+      "abstract": "This study examines the effects of monopsony on productivity and growth using an endogenous growth model with heterogeneous firms facing upward-sloping labor supply curves. The framework rationalizes the prevalence of unproductive yet innovating firms. Calibration to U.S. data confirms previous findings that monopsony decreases static productivity. However, it also leads to higher growth. We extend the model to feature size-based transfers to firms. Neutralizing monopsony raises output by 16.7% but lowers growth by a third. A moderate policy that narrows the markdown from 12% to 4% maximizes the present value of output, raising it 8.6% above the calibrated economy.",
       "pdf": "papers/monopsony-creative-destruction.pdf"
     },
     {
