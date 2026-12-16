@@ -39,7 +39,15 @@ def main():
     papers = []
     for paper in data["papers"]:
         coauthors = ""
-        if paper["coauthors"]:
+        if paper.get("random_author_order"):
+            # AEA convention: the full author list, separated by a circled r, marks a randomized order.
+            names = []
+            for name in paper["random_author_order"]:
+                url = data.get("coauthor_urls", {}).get(name)
+                names.append(f'<a href="{e(url)}">{e(name)}</a>' if url else e(name))
+            separator = ' <span class="random-order" role="img" aria-label="(random author order)" title="Random author order">ⓡ</span> '
+            coauthors = f'<p class="coauthors">{separator.join(names)}</p>'
+        elif paper.get("coauthors"):
             names = []
             for name in paper["coauthors"]:
                 url = data.get("coauthor_urls", {}).get(name)
@@ -53,6 +61,8 @@ def main():
             links.append(f'<a class="download-link" href="{e(paper["pdf"])}" aria-label="Download {e(paper["title"])} (PDF)">{pdf_icon}<span>Download</span></a>')
         if paper.get("cesifo_url"):
             links.append(f'<a href="{e(paper["cesifo_url"])}">CESifo version <span aria-hidden="true">↗</span></a>')
+        if paper.get("note"):
+            links.append(f'<span class="paper-note">{e(paper["note"])}</span>')
         resources = '<div class="paper-links">' + "".join(links) + '</div>' if links else ""
         abstract = ""
         if paper.get("abstract"):
